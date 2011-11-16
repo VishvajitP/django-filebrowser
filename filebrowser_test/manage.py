@@ -1,4 +1,7 @@
 #!/usr/bin/env python
+import utils.http_session
+import utils.transport
+import utils.session
 from django.core.management import execute_manager
 import imp
 try:
