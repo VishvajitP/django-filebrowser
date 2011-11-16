@@ -4,3 +4,5 @@ dist
 *.egg-info
 *.pot
 .DS_store
+config.bat
+node_modules
